@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0051-n-queens](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0051-n-queens) |
 | [0216-combination-sum-iii](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0239-sliding-window-maximum) |
@@ -122,5 +123,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0051-n-queens) |
 | [0216-combination-sum-iii](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0216-combination-sum-iii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Hiteshvashishth02/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
